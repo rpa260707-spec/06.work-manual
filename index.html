@@ -654,7 +654,7 @@
     .toolbar-btn.text-btn{display:none;}
   }
   @media (max-width:860px){
-    .sidebar{left:-310px;width:min(88vw,310px);}
+    .sidebar{position:fixed;top:0;bottom:0;left:-310px;width:min(88vw,310px);overflow-y:auto;z-index:50;}
     .sidebar.open{left:0;}
     .sidebar-close{display:block;}
     .menu-toggle{display:flex!important;box-shadow:0 8px 20px rgba(31,95,145,.22);}
@@ -691,6 +691,18 @@
     .callout{font-size:.88rem;}
   }
 
+</style>
+<style id="fiti-mobile">
+/* 폰 가독성 공통(2026-11-11) — 640px 이하에서 작은 글씨를 13px 로 올리고, 단어 중간 줄바꿈 · 가로 넘침을 막습니다 */
+@media (max-width:640px){
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  body{word-break:keep-all;overflow-wrap:break-word;overflow-x:hidden}
+  small,th,td,li,dd,dt,summary,figcaption,label,.card__k,.cb__foot,.rate__u,.hint,.msg,.muted,.text-xs,.text-\[10px\],.text-\[11px\]{font-size:13px!important;line-height:1.55}
+  img,video{max-width:100%;height:auto}
+  .cb__chips{flex-wrap:wrap!important;overflow:visible!important}
+  pre,code{white-space:pre-wrap}
+  .sidebar-sub,.num,.toolbar-btn,.keyword-chip,.search-state,.eyebrow,.hero-org,.n,.desc,.type-badge,.ic,.mt,.doc-note,.topic-chevron,.pill{font-size:13px!important}code{font-size:12.5px!important}
+}
 </style>
 </head>
 <body>
